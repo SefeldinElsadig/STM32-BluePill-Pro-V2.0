@@ -1,0 +1,10 @@
+# KiCad local / temporary files
+.history/
+*-backups/
+*.kicad_prl
+*.lck
+fp-info-cache
+*.bak
+~*
+*.tmp
+__pycache__/
